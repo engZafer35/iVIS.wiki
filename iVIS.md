@@ -7,4 +7,4 @@ Also besides the above information, the master device has a storage area as sd c
 # **2. Block Diagram**
 System block diagram is illustrated below. 
 
-/home/CORP.AIRTIES.COM/zafer.satilmis/Pictures/Selection_004.png
+![image](https://user-images.githubusercontent.com/50862034/133905871-c6650e69-1c1f-4592-a696-2e313f2976f9.png)
